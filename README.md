@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Olá, eu sou o Luc4Sant0s!
+# 👋 Olá, eu sou o Lucas!
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Explorando+o+mundo+da+tecnologia;Programando+em+Python;Linux%2C+Windows+e+servidores" alt="Animação de texto: tecnologia, Python, Linux, Windows e servidores" />
 
